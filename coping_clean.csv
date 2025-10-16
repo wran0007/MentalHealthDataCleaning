@@ -1,0 +1,761 @@
+age,gender,mental_stress_level,stress_coping_mechanisms,sleep_duration_hours_per_night,sleep_hours,coping_strategy_simple
+22,Female,9,Walking or Nature Walks,12,12,walking
+25,Female,9,Meditation,6,6,meditation_yoga
+24,Female,9,Reading,12,12,reading
+20,Male,1,Social Media Engagement,7,7,social_media
+28,Male,7,Exercise,8,8,exercise
+24,Female,2,Talking to Friends,4,4,talking
+23,Female,10,Yoga,9,9,meditation_yoga
+25,Male,4,Meditation,4,4,meditation_yoga
+19,Female,8,Talking to Friends,6,6,talking
+21,Male,1,Talking to Friends,4,4,talking
+24,Male,10,Exercise,11,11,exercise
+25,Male,3,Reading,12,12,reading
+25,Female,9,Reading,10,10,reading
+21,Female,4,Exercise,4,4,exercise
+22,Male,10,Reading,10,10,reading
+24,Female,3,Social Media Engagement,4,4,social_media
+23,Female,1,Watching Sports,5,5,exercise
+18,Female,9,Exercise,8,8,exercise
+27,Male,4,Yoga,5,5,meditation_yoga
+24,Female,3,Spending Time Alone,12,12,other
+18,Female,1,Spending Time Alone,7,7,other
+30,Other,4,Watching Sports,12,12,exercise
+24,Male,1,Social Media Engagement,6,6,social_media
+28,Other,1,Travelling,12,12,other
+28,Male,3,Walking or Nature Walks,11,11,walking
+23,Female,6,Talking to Friends,7,7,talking
+29,Female,8,Spending Time Alone,7,7,other
+25,Female,7,Talking to Friends,12,12,talking
+28,Male,10,Talking to Friends,11,11,talking
+26,Other,8,Watching Sports,5,5,exercise
+28,Male,1,Exercise,10,10,exercise
+18,Male,10,Watching Sports,4,4,exercise
+20,Female,1,Travelling,6,6,other
+26,Female,9,Exercise,10,10,exercise
+18,Female,4,Meditation,5,5,meditation_yoga
+22,Female,2,Travelling,9,9,other
+21,Male,4,Social Media Engagement,10,10,social_media
+27,Male,1,Reading,4,4,reading
+25,Male,8,Meditation,9,9,meditation_yoga
+23,Male,8,Social Media Engagement,8,8,social_media
+24,Male,6,Meditation,11,11,meditation_yoga
+21,Male,5,Talking to Friends,8,8,talking
+21,Male,8,Reading,6,6,reading
+29,Male,9,Exercise,10,10,exercise
+24,Male,2,Exercise,8,8,exercise
+28,Male,6,Watching Sports,7,7,exercise
+30,Male,1,Watching Sports,11,11,exercise
+24,Other,4,Meditation,11,11,meditation_yoga
+19,Female,10,Social Media Engagement,5,5,social_media
+28,Male,1,Talking to Friends,10,10,talking
+21,Female,5,Reading,12,12,reading
+18,Other,8,Yoga,11,11,meditation_yoga
+27,Female,2,Exercise,10,10,exercise
+24,Male,2,Spending Time Alone,6,6,other
+18,Female,4,Walking or Nature Walks,11,11,walking
+18,Male,9,Walking or Nature Walks,5,5,walking
+27,Female,5,Exercise,7,7,exercise
+18,Female,1,Reading,11,11,reading
+29,Male,1,Talking to Friends,6,6,talking
+25,Female,9,Reading,9,9,reading
+26,Female,1,Meditation,4,4,meditation_yoga
+25,Male,8,Exercise,11,11,exercise
+30,Male,9,Meditation,6,6,meditation_yoga
+28,Female,9,Exercise,10,10,exercise
+30,Male,8,Spending Time Alone,11,11,other
+22,Male,3,Exercise,11,11,exercise
+24,Female,4,Social Media Engagement,12,12,social_media
+30,Female,5,Exercise,10,10,exercise
+18,Female,3,Travelling,5,5,other
+24,Male,4,Social Media Engagement,4,4,social_media
+20,Other,8,Watching Sports,8,8,exercise
+18,Male,4,Yoga,4,4,meditation_yoga
+24,Male,2,Watching Sports,6,6,exercise
+19,Other,5,Meditation,5,5,meditation_yoga
+18,Male,5,Talking to Friends,7,7,talking
+23,Female,6,Exercise,6,6,exercise
+30,Female,3,Social Media Engagement,12,12,social_media
+25,Male,7,Social Media Engagement,5,5,social_media
+18,Other,8,Exercise,11,11,exercise
+28,Male,5,Talking to Friends,6,6,talking
+26,Female,7,Exercise,7,7,exercise
+21,Female,8,Exercise,9,9,exercise
+21,Other,10,Travelling,10,10,other
+21,Female,2,Reading,7,7,reading
+26,Male,9,Social Media Engagement,4,4,social_media
+20,Other,7,Exercise,5,5,exercise
+18,Male,7,Yoga,12,12,meditation_yoga
+30,Female,3,Social Media Engagement,4,4,social_media
+27,Female,5,Travelling,7,7,other
+27,Female,3,Meditation,7,7,meditation_yoga
+25,Female,7,Social Media Engagement,10,10,social_media
+30,Male,8,Meditation,7,7,meditation_yoga
+27,Male,1,Travelling,6,6,other
+26,Female,2,Exercise,11,11,exercise
+20,Male,2,Spending Time Alone,8,8,other
+23,Female,6,Meditation,4,4,meditation_yoga
+29,Male,10,Spending Time Alone,11,11,other
+25,Female,6,Travelling,8,8,other
+30,Female,10,Meditation,7,7,meditation_yoga
+25,Female,7,Social Media Engagement,10,10,social_media
+26,Male,5,Yoga,9,9,meditation_yoga
+23,Female,6,Talking to Friends,7,7,talking
+19,Male,1,Reading,10,10,reading
+19,Male,5,Talking to Friends,8,8,talking
+23,Female,5,Exercise,5,5,exercise
+26,Other,8,Reading,12,12,reading
+27,Female,8,Yoga,9,9,meditation_yoga
+21,Male,2,Meditation,10,10,meditation_yoga
+29,Female,1,Social Media Engagement,11,11,social_media
+29,Male,7,Walking or Nature Walks,9,9,walking
+23,Male,10,Meditation,9,9,meditation_yoga
+18,Male,2,Yoga,7,7,meditation_yoga
+20,Female,9,Walking or Nature Walks,10,10,walking
+23,Female,3,Reading,11,11,reading
+27,Female,1,Travelling,11,11,other
+25,Male,1,Reading,11,11,reading
+21,Male,5,Talking to Friends,6,6,talking
+24,Female,2,Yoga,10,10,meditation_yoga
+24,Female,2,Travelling,4,4,other
+30,Female,2,Reading,7,7,reading
+21,Female,10,Meditation,11,11,meditation_yoga
+25,Male,6,Watching Sports,12,12,exercise
+21,Female,3,Yoga,12,12,meditation_yoga
+25,Female,7,Watching Sports,7,7,exercise
+28,Other,1,Spending Time Alone,4,4,other
+20,Male,6,Travelling,9,9,other
+24,Other,7,Watching Sports,7,7,exercise
+21,Other,10,Yoga,12,12,meditation_yoga
+18,Female,6,Spending Time Alone,7,7,other
+23,Female,5,Exercise,10,10,exercise
+29,Female,1,Meditation,8,8,meditation_yoga
+24,Other,9,Yoga,12,12,meditation_yoga
+25,Male,8,Talking to Friends,6,6,talking
+28,Female,7,Social Media Engagement,11,11,social_media
+18,Male,8,Exercise,6,6,exercise
+20,Female,2,Social Media Engagement,9,9,social_media
+24,Male,6,Reading,12,12,reading
+28,Female,5,Spending Time Alone,10,10,other
+29,Male,3,Reading,8,8,reading
+19,Female,7,Spending Time Alone,11,11,other
+30,Male,10,Watching Sports,11,11,exercise
+25,Female,10,Social Media Engagement,11,11,social_media
+21,Male,9,Reading,6,6,reading
+18,Male,8,Reading,5,5,reading
+25,Male,4,Social Media Engagement,8,8,social_media
+29,Female,4,Social Media Engagement,7,7,social_media
+23,Female,8,Meditation,7,7,meditation_yoga
+22,Male,8,Exercise,8,8,exercise
+23,Female,1,Walking or Nature Walks,4,4,walking
+19,Male,5,Talking to Friends,10,10,talking
+22,Female,8,Walking or Nature Walks,8,8,walking
+26,Female,5,Reading,10,10,reading
+22,Male,8,Watching Sports,4,4,exercise
+27,Male,5,Exercise,4,4,exercise
+19,Male,1,Reading,12,12,reading
+23,Female,9,Walking or Nature Walks,6,6,walking
+20,Female,7,Yoga,12,12,meditation_yoga
+28,Male,9,Walking or Nature Walks,7,7,walking
+26,Male,4,Walking or Nature Walks,5,5,walking
+25,Female,7,Watching Sports,9,9,exercise
+28,Female,9,Walking or Nature Walks,11,11,walking
+21,Male,4,Yoga,4,4,meditation_yoga
+19,Male,5,Meditation,11,11,meditation_yoga
+27,Male,5,Talking to Friends,10,10,talking
+22,Other,8,Travelling,8,8,other
+21,Female,10,Social Media Engagement,12,12,social_media
+21,Female,3,Watching Sports,11,11,exercise
+24,Female,1,Talking to Friends,10,10,talking
+27,Female,4,Yoga,10,10,meditation_yoga
+28,Other,9,Social Media Engagement,12,12,social_media
+26,Female,7,Watching Sports,12,12,exercise
+24,Female,4,Yoga,12,12,meditation_yoga
+19,Male,2,Watching Sports,6,6,exercise
+20,Female,10,Social Media Engagement,7,7,social_media
+21,Male,3,Meditation,11,11,meditation_yoga
+22,Other,2,Travelling,11,11,other
+27,Female,3,Watching Sports,7,7,exercise
+27,Male,3,Watching Sports,4,4,exercise
+26,Female,9,Yoga,9,9,meditation_yoga
+18,Female,3,Spending Time Alone,8,8,other
+21,Female,8,Talking to Friends,8,8,talking
+26,Male,3,Social Media Engagement,7,7,social_media
+30,Male,9,Reading,11,11,reading
+22,Female,3,Yoga,7,7,meditation_yoga
+28,Male,1,Exercise,5,5,exercise
+25,Female,9,Spending Time Alone,4,4,other
+23,Female,10,Social Media Engagement,8,8,social_media
+26,Female,6,Travelling,10,10,other
+25,Female,8,Talking to Friends,8,8,talking
+23,Male,10,Exercise,12,12,exercise
+20,Female,6,Travelling,7,7,other
+24,Female,10,Yoga,9,9,meditation_yoga
+22,Female,6,Spending Time Alone,7,7,other
+30,Male,6,Travelling,11,11,other
+22,Female,2,Watching Sports,7,7,exercise
+19,Male,9,Exercise,12,12,exercise
+27,Male,3,Reading,6,6,reading
+30,Male,8,Walking or Nature Walks,12,12,walking
+30,Female,7,Travelling,8,8,other
+20,Other,1,Spending Time Alone,6,6,other
+21,Female,5,Reading,6,6,reading
+18,Male,5,Travelling,6,6,other
+29,Male,8,Reading,11,11,reading
+21,Male,1,Reading,11,11,reading
+18,Other,2,Meditation,11,11,meditation_yoga
+23,Male,4,Meditation,8,8,meditation_yoga
+22,Female,9,Reading,12,12,reading
+18,Male,1,Reading,6,6,reading
+25,Male,4,Walking or Nature Walks,12,12,walking
+21,Female,5,Meditation,7,7,meditation_yoga
+19,Other,4,Travelling,8,8,other
+20,Male,9,Talking to Friends,9,9,talking
+21,Female,8,Social Media Engagement,10,10,social_media
+23,Female,5,Reading,4,4,reading
+22,Male,9,Exercise,4,4,exercise
+21,Other,2,Watching Sports,8,8,exercise
+29,Female,8,Walking or Nature Walks,12,12,walking
+19,Female,6,Talking to Friends,6,6,talking
+26,Female,9,Yoga,8,8,meditation_yoga
+23,Male,4,Talking to Friends,4,4,talking
+27,Female,7,Talking to Friends,9,9,talking
+20,Male,10,Watching Sports,9,9,exercise
+20,Male,3,Talking to Friends,11,11,talking
+20,Other,7,Watching Sports,9,9,exercise
+20,Female,9,Talking to Friends,10,10,talking
+18,Female,10,Walking or Nature Walks,10,10,walking
+18,Male,7,Social Media Engagement,8,8,social_media
+20,Male,1,Meditation,7,7,meditation_yoga
+24,Male,1,Social Media Engagement,11,11,social_media
+22,Male,4,Travelling,7,7,other
+21,Male,4,Spending Time Alone,4,4,other
+21,Female,2,Yoga,4,4,meditation_yoga
+29,Male,3,Yoga,12,12,meditation_yoga
+27,Female,6,Exercise,4,4,exercise
+24,Male,7,Reading,7,7,reading
+19,Other,7,Meditation,7,7,meditation_yoga
+18,Female,10,Talking to Friends,5,5,talking
+29,Female,3,Spending Time Alone,6,6,other
+18,Male,3,Talking to Friends,9,9,talking
+19,Male,4,Meditation,8,8,meditation_yoga
+28,Male,6,Reading,8,8,reading
+25,Female,4,Yoga,11,11,meditation_yoga
+28,Male,3,Talking to Friends,4,4,talking
+24,Female,4,Travelling,10,10,other
+19,Male,2,Social Media Engagement,7,7,social_media
+25,Female,2,Walking or Nature Walks,6,6,walking
+22,Other,1,Travelling,6,6,other
+24,Other,2,Exercise,4,4,exercise
+21,Female,5,Watching Sports,6,6,exercise
+23,Other,6,Yoga,12,12,meditation_yoga
+30,Male,1,Exercise,10,10,exercise
+29,Female,6,Spending Time Alone,9,9,other
+29,Female,2,Meditation,7,7,meditation_yoga
+27,Female,4,Travelling,11,11,other
+20,Female,3,Social Media Engagement,4,4,social_media
+29,Other,1,Reading,5,5,reading
+20,Male,10,Yoga,9,9,meditation_yoga
+24,Male,7,Reading,12,12,reading
+24,Female,5,Talking to Friends,6,6,talking
+30,Male,8,Yoga,6,6,meditation_yoga
+18,Male,10,Meditation,6,6,meditation_yoga
+27,Female,1,Travelling,6,6,other
+19,Male,4,Spending Time Alone,11,11,other
+19,Female,10,Yoga,5,5,meditation_yoga
+29,Female,10,Watching Sports,10,10,exercise
+28,Female,1,Meditation,4,4,meditation_yoga
+28,Female,6,Walking or Nature Walks,6,6,walking
+26,Male,6,Spending Time Alone,5,5,other
+23,Male,7,Walking or Nature Walks,11,11,walking
+21,Female,5,Talking to Friends,12,12,talking
+18,Male,7,Spending Time Alone,10,10,other
+24,Male,2,Travelling,8,8,other
+18,Male,2,Watching Sports,10,10,exercise
+18,Male,5,Watching Sports,11,11,exercise
+30,Male,6,Travelling,7,7,other
+19,Male,8,Yoga,4,4,meditation_yoga
+29,Female,10,Walking or Nature Walks,11,11,walking
+18,Female,10,Social Media Engagement,12,12,social_media
+23,Female,4,Walking or Nature Walks,12,12,walking
+26,Male,7,Social Media Engagement,5,5,social_media
+18,Female,3,Travelling,9,9,other
+21,Female,9,Meditation,4,4,meditation_yoga
+29,Female,1,Watching Sports,4,4,exercise
+29,Male,5,Exercise,8,8,exercise
+24,Male,2,Meditation,12,12,meditation_yoga
+27,Female,5,Exercise,6,6,exercise
+29,Female,2,Travelling,5,5,other
+25,Other,6,Talking to Friends,4,4,talking
+21,Female,3,Meditation,9,9,meditation_yoga
+22,Female,4,Exercise,6,6,exercise
+28,Male,2,Watching Sports,6,6,exercise
+24,Female,8,Reading,4,4,reading
+21,Female,5,Spending Time Alone,5,5,other
+30,Other,2,Social Media Engagement,12,12,social_media
+20,Male,6,Yoga,10,10,meditation_yoga
+27,Male,10,Spending Time Alone,11,11,other
+19,Male,8,Reading,6,6,reading
+19,Female,10,Travelling,5,5,other
+24,Female,1,Travelling,12,12,other
+25,Female,5,Meditation,8,8,meditation_yoga
+26,Female,5,Yoga,6,6,meditation_yoga
+23,Female,7,Spending Time Alone,7,7,other
+25,Male,3,Walking or Nature Walks,11,11,walking
+29,Female,2,Travelling,5,5,other
+19,Female,7,Meditation,12,12,meditation_yoga
+19,Female,6,Reading,12,12,reading
+25,Female,10,Social Media Engagement,7,7,social_media
+24,Male,4,Social Media Engagement,12,12,social_media
+26,Female,5,Reading,9,9,reading
+18,Male,10,Travelling,12,12,other
+24,Female,1,Watching Sports,5,5,exercise
+22,Female,2,Social Media Engagement,11,11,social_media
+19,Other,4,Social Media Engagement,6,6,social_media
+26,Female,2,Travelling,7,7,other
+29,Female,8,Walking or Nature Walks,10,10,walking
+25,Female,9,Watching Sports,4,4,exercise
+22,Male,6,Spending Time Alone,12,12,other
+18,Female,10,Talking to Friends,4,4,talking
+24,Female,10,Social Media Engagement,10,10,social_media
+23,Other,9,Walking or Nature Walks,9,9,walking
+30,Male,10,Social Media Engagement,11,11,social_media
+25,Female,6,Travelling,5,5,other
+22,Male,4,Reading,5,5,reading
+25,Male,1,Travelling,6,6,other
+25,Female,9,Spending Time Alone,9,9,other
+29,Female,6,Yoga,9,9,meditation_yoga
+22,Other,6,Spending Time Alone,6,6,other
+26,Female,10,Travelling,10,10,other
+30,Other,4,Yoga,7,7,meditation_yoga
+19,Male,10,Watching Sports,12,12,exercise
+26,Female,9,Yoga,4,4,meditation_yoga
+20,Male,6,Spending Time Alone,6,6,other
+26,Female,5,Social Media Engagement,4,4,social_media
+26,Male,1,Spending Time Alone,9,9,other
+19,Female,8,Travelling,4,4,other
+25,Male,3,Walking or Nature Walks,7,7,walking
+27,Male,6,Walking or Nature Walks,8,8,walking
+24,Female,7,Spending Time Alone,9,9,other
+25,Male,6,Meditation,4,4,meditation_yoga
+28,Male,9,Reading,4,4,reading
+28,Female,9,Spending Time Alone,11,11,other
+25,Male,6,Travelling,10,10,other
+25,Female,8,Spending Time Alone,4,4,other
+24,Male,7,Social Media Engagement,6,6,social_media
+25,Female,7,Reading,11,11,reading
+25,Male,2,Meditation,12,12,meditation_yoga
+18,Male,6,Exercise,8,8,exercise
+18,Male,1,Travelling,5,5,other
+19,Male,8,Yoga,9,9,meditation_yoga
+27,Female,2,Spending Time Alone,10,10,other
+26,Other,8,Travelling,10,10,other
+29,Male,1,Watching Sports,10,10,exercise
+18,Male,8,Spending Time Alone,7,7,other
+24,Male,2,Travelling,4,4,other
+18,Male,2,Social Media Engagement,5,5,social_media
+30,Female,3,Yoga,4,4,meditation_yoga
+24,Female,2,Travelling,7,7,other
+30,Male,5,Watching Sports,11,11,exercise
+25,Male,1,Travelling,10,10,other
+30,Female,7,Reading,5,5,reading
+26,Female,10,Travelling,7,7,other
+20,Female,4,Watching Sports,5,5,exercise
+22,Male,2,Watching Sports,5,5,exercise
+20,Male,7,Yoga,11,11,meditation_yoga
+27,Female,1,Yoga,8,8,meditation_yoga
+24,Female,2,Social Media Engagement,11,11,social_media
+22,Female,6,Travelling,6,6,other
+26,Female,8,Travelling,10,10,other
+24,Female,2,Spending Time Alone,10,10,other
+30,Male,3,Meditation,5,5,meditation_yoga
+21,Female,2,Exercise,12,12,exercise
+25,Other,8,Reading,4,4,reading
+30,Female,4,Exercise,11,11,exercise
+30,Female,7,Talking to Friends,8,8,talking
+26,Male,4,Social Media Engagement,8,8,social_media
+20,Other,10,Exercise,11,11,exercise
+26,Female,1,Talking to Friends,7,7,talking
+28,Female,9,Spending Time Alone,8,8,other
+25,Female,2,Social Media Engagement,8,8,social_media
+19,Female,2,Reading,7,7,reading
+18,Male,7,Travelling,6,6,other
+19,Female,9,Exercise,11,11,exercise
+23,Male,1,Spending Time Alone,6,6,other
+20,Male,2,Walking or Nature Walks,8,8,walking
+21,Female,5,Meditation,10,10,meditation_yoga
+27,Other,6,Talking to Friends,6,6,talking
+19,Male,8,Walking or Nature Walks,10,10,walking
+28,Female,4,Reading,8,8,reading
+20,Female,8,Spending Time Alone,4,4,other
+20,Male,4,Spending Time Alone,9,9,other
+22,Male,6,Meditation,6,6,meditation_yoga
+30,Female,2,Meditation,4,4,meditation_yoga
+27,Male,6,Walking or Nature Walks,9,9,walking
+30,Female,3,Social Media Engagement,4,4,social_media
+18,Male,5,Exercise,11,11,exercise
+25,Male,10,Travelling,10,10,other
+30,Female,9,Watching Sports,11,11,exercise
+30,Female,2,Meditation,9,9,meditation_yoga
+23,Male,10,Yoga,6,6,meditation_yoga
+21,Male,5,Meditation,11,11,meditation_yoga
+20,Male,10,Watching Sports,9,9,exercise
+29,Male,3,Walking or Nature Walks,7,7,walking
+18,Other,5,Social Media Engagement,8,8,social_media
+25,Male,2,Yoga,4,4,meditation_yoga
+18,Female,6,Talking to Friends,4,4,talking
+30,Male,1,Social Media Engagement,12,12,social_media
+28,Other,4,Watching Sports,11,11,exercise
+25,Female,6,Social Media Engagement,6,6,social_media
+18,Other,3,Social Media Engagement,5,5,social_media
+29,Female,9,Spending Time Alone,10,10,other
+22,Male,2,Yoga,5,5,meditation_yoga
+23,Male,5,Meditation,4,4,meditation_yoga
+21,Female,2,Watching Sports,11,11,exercise
+21,Male,1,Yoga,7,7,meditation_yoga
+28,Female,2,Walking or Nature Walks,7,7,walking
+23,Other,3,Reading,5,5,reading
+22,Female,3,Walking or Nature Walks,12,12,walking
+19,Male,7,Exercise,7,7,exercise
+19,Female,4,Reading,8,8,reading
+26,Other,8,Travelling,11,11,other
+30,Other,5,Social Media Engagement,10,10,social_media
+24,Other,10,Watching Sports,10,10,exercise
+27,Male,7,Watching Sports,12,12,exercise
+20,Female,9,Meditation,11,11,meditation_yoga
+27,Female,3,Social Media Engagement,8,8,social_media
+18,Female,7,Watching Sports,10,10,exercise
+26,Female,9,Travelling,5,5,other
+21,Male,5,Reading,5,5,reading
+22,Female,1,Meditation,4,4,meditation_yoga
+20,Male,6,Yoga,4,4,meditation_yoga
+23,Male,7,Travelling,9,9,other
+28,Female,4,Spending Time Alone,4,4,other
+29,Male,8,Social Media Engagement,7,7,social_media
+20,Female,6,Talking to Friends,12,12,talking
+25,Female,10,Meditation,11,11,meditation_yoga
+24,Male,5,Reading,12,12,reading
+25,Female,7,Walking or Nature Walks,9,9,walking
+26,Female,10,Yoga,10,10,meditation_yoga
+26,Female,9,Reading,8,8,reading
+26,Female,8,Reading,9,9,reading
+20,Male,8,Yoga,8,8,meditation_yoga
+20,Male,4,Reading,6,6,reading
+29,Female,2,Walking or Nature Walks,12,12,walking
+27,Male,6,Spending Time Alone,6,6,other
+23,Female,1,Talking to Friends,8,8,talking
+28,Female,9,Watching Sports,5,5,exercise
+21,Female,2,Yoga,12,12,meditation_yoga
+27,Female,8,Reading,6,6,reading
+29,Other,3,Yoga,7,7,meditation_yoga
+27,Other,3,Walking or Nature Walks,7,7,walking
+23,Female,6,Meditation,10,10,meditation_yoga
+30,Female,10,Social Media Engagement,9,9,social_media
+19,Male,8,Reading,11,11,reading
+18,Other,7,Watching Sports,10,10,exercise
+27,Male,5,Reading,9,9,reading
+25,Male,9,Social Media Engagement,7,7,social_media
+19,Female,5,Talking to Friends,12,12,talking
+27,Male,9,Watching Sports,10,10,exercise
+23,Male,10,Reading,10,10,reading
+20,Male,10,Yoga,4,4,meditation_yoga
+30,Male,10,Spending Time Alone,8,8,other
+19,Male,3,Watching Sports,4,4,exercise
+30,Male,5,Reading,10,10,reading
+26,Female,5,Social Media Engagement,4,4,social_media
+23,Male,9,Reading,12,12,reading
+28,Other,8,Exercise,6,6,exercise
+29,Female,7,Social Media Engagement,6,6,social_media
+30,Male,3,Travelling,11,11,other
+18,Male,10,Watching Sports,4,4,exercise
+29,Female,2,Travelling,7,7,other
+23,Male,4,Reading,9,9,reading
+24,Male,7,Travelling,5,5,other
+22,Male,8,Travelling,8,8,other
+24,Male,3,Yoga,10,10,meditation_yoga
+19,Female,8,Exercise,12,12,exercise
+24,Male,4,Travelling,7,7,other
+24,Female,9,Yoga,8,8,meditation_yoga
+20,Male,5,Travelling,11,11,other
+21,Male,10,Yoga,4,4,meditation_yoga
+18,Female,7,Social Media Engagement,6,6,social_media
+22,Female,2,Watching Sports,5,5,exercise
+26,Other,4,Walking or Nature Walks,7,7,walking
+26,Male,6,Reading,5,5,reading
+18,Other,7,Reading,10,10,reading
+21,Male,6,Yoga,5,5,meditation_yoga
+30,Female,2,Travelling,9,9,other
+30,Male,3,Yoga,4,4,meditation_yoga
+29,Other,6,Social Media Engagement,5,5,social_media
+30,Male,2,Watching Sports,11,11,exercise
+23,Male,7,Reading,11,11,reading
+22,Other,9,Exercise,9,9,exercise
+27,Male,3,Reading,7,7,reading
+22,Female,4,Reading,7,7,reading
+26,Male,4,Exercise,4,4,exercise
+19,Male,4,Reading,10,10,reading
+18,Female,8,Reading,11,11,reading
+24,Female,9,Spending Time Alone,8,8,other
+29,Other,2,Walking or Nature Walks,6,6,walking
+28,Male,2,Exercise,8,8,exercise
+22,Female,3,Travelling,5,5,other
+29,Male,3,Reading,6,6,reading
+23,Female,6,Meditation,8,8,meditation_yoga
+28,Male,9,Meditation,10,10,meditation_yoga
+24,Female,6,Walking or Nature Walks,5,5,walking
+24,Male,8,Spending Time Alone,5,5,other
+19,Female,5,Social Media Engagement,11,11,social_media
+18,Male,8,Spending Time Alone,8,8,other
+24,Male,5,Social Media Engagement,10,10,social_media
+27,Female,9,Yoga,12,12,meditation_yoga
+24,Male,7,Watching Sports,5,5,exercise
+25,Female,3,Yoga,9,9,meditation_yoga
+21,Female,6,Reading,10,10,reading
+21,Female,2,Meditation,4,4,meditation_yoga
+24,Male,2,Watching Sports,12,12,exercise
+30,Male,6,Exercise,10,10,exercise
+30,Female,10,Travelling,8,8,other
+22,Female,1,Reading,7,7,reading
+25,Female,2,Reading,7,7,reading
+27,Female,6,Spending Time Alone,10,10,other
+19,Female,5,Walking or Nature Walks,10,10,walking
+28,Female,7,Reading,5,5,reading
+28,Female,3,Exercise,8,8,exercise
+29,Female,4,Walking or Nature Walks,12,12,walking
+27,Male,8,Walking or Nature Walks,12,12,walking
+30,Other,8,Talking to Friends,9,9,talking
+20,Male,4,Walking or Nature Walks,6,6,walking
+26,Male,1,Walking or Nature Walks,12,12,walking
+30,Male,4,Walking or Nature Walks,8,8,walking
+30,Male,3,Meditation,6,6,meditation_yoga
+28,Male,4,Talking to Friends,5,5,talking
+25,Female,5,Yoga,9,9,meditation_yoga
+18,Male,1,Walking or Nature Walks,11,11,walking
+29,Male,10,Reading,9,9,reading
+19,Male,1,Walking or Nature Walks,5,5,walking
+27,Male,5,Meditation,10,10,meditation_yoga
+19,Female,7,Walking or Nature Walks,11,11,walking
+30,Male,8,Yoga,8,8,meditation_yoga
+24,Female,6,Spending Time Alone,10,10,other
+18,Male,1,Meditation,7,7,meditation_yoga
+28,Male,7,Talking to Friends,11,11,talking
+25,Female,2,Spending Time Alone,9,9,other
+27,Male,1,Exercise,12,12,exercise
+18,Female,5,Watching Sports,11,11,exercise
+27,Male,3,Social Media Engagement,7,7,social_media
+30,Male,3,Reading,6,6,reading
+25,Male,8,Watching Sports,5,5,exercise
+21,Female,3,Exercise,9,9,exercise
+29,Female,1,Travelling,9,9,other
+21,Male,4,Watching Sports,9,9,exercise
+26,Female,3,Social Media Engagement,8,8,social_media
+23,Male,5,Walking or Nature Walks,11,11,walking
+20,Male,2,Reading,8,8,reading
+20,Female,7,Talking to Friends,10,10,talking
+30,Male,10,Talking to Friends,9,9,talking
+24,Female,10,Walking or Nature Walks,11,11,walking
+29,Male,3,Social Media Engagement,12,12,social_media
+25,Male,5,Yoga,8,8,meditation_yoga
+29,Male,10,Walking or Nature Walks,10,10,walking
+22,Female,9,Reading,8,8,reading
+18,Female,4,Walking or Nature Walks,7,7,walking
+24,Male,9,Exercise,8,8,exercise
+23,Male,8,Exercise,7,7,exercise
+19,Female,4,Walking or Nature Walks,10,10,walking
+18,Female,2,Walking or Nature Walks,11,11,walking
+29,Male,1,Exercise,4,4,exercise
+25,Female,1,Walking or Nature Walks,10,10,walking
+29,Male,4,Meditation,5,5,meditation_yoga
+18,Male,9,Meditation,6,6,meditation_yoga
+18,Male,9,Social Media Engagement,12,12,social_media
+19,Male,10,Social Media Engagement,9,9,social_media
+22,Male,4,Social Media Engagement,9,9,social_media
+30,Male,5,Walking or Nature Walks,7,7,walking
+30,Female,8,Talking to Friends,11,11,talking
+21,Female,4,Walking or Nature Walks,6,6,walking
+30,Female,5,Walking or Nature Walks,9,9,walking
+24,Male,1,Reading,4,4,reading
+29,Male,7,Meditation,12,12,meditation_yoga
+21,Male,8,Yoga,12,12,meditation_yoga
+19,Male,1,Reading,5,5,reading
+28,Female,2,Talking to Friends,7,7,talking
+26,Female,2,Reading,4,4,reading
+24,Male,2,Reading,12,12,reading
+28,Male,9,Walking or Nature Walks,7,7,walking
+22,Female,2,Spending Time Alone,8,8,other
+27,Female,10,Yoga,8,8,meditation_yoga
+23,Female,7,Talking to Friends,9,9,talking
+27,Other,9,Exercise,7,7,exercise
+19,Male,4,Travelling,7,7,other
+21,Male,10,Talking to Friends,5,5,talking
+21,Male,7,Travelling,9,9,other
+21,Male,5,Yoga,10,10,meditation_yoga
+20,Female,6,Meditation,7,7,meditation_yoga
+29,Female,7,Meditation,11,11,meditation_yoga
+19,Female,2,Spending Time Alone,8,8,other
+27,Male,3,Walking or Nature Walks,6,6,walking
+26,Male,2,Reading,11,11,reading
+28,Female,2,Reading,11,11,reading
+18,Male,5,Walking or Nature Walks,9,9,walking
+30,Male,7,Yoga,10,10,meditation_yoga
+30,Female,10,Talking to Friends,11,11,talking
+30,Other,6,Yoga,5,5,meditation_yoga
+25,Female,1,Meditation,5,5,meditation_yoga
+20,Male,5,Spending Time Alone,6,6,other
+30,Male,5,Travelling,7,7,other
+18,Male,6,Spending Time Alone,7,7,other
+22,Male,6,Travelling,7,7,other
+27,Male,4,Walking or Nature Walks,9,9,walking
+28,Male,9,Meditation,11,11,meditation_yoga
+25,Male,2,Talking to Friends,12,12,talking
+20,Female,3,Travelling,10,10,other
+25,Female,4,Yoga,5,5,meditation_yoga
+18,Male,9,Yoga,4,4,meditation_yoga
+29,Male,5,Exercise,9,9,exercise
+23,Male,2,Walking or Nature Walks,6,6,walking
+21,Male,3,Watching Sports,8,8,exercise
+25,Male,7,Talking to Friends,7,7,talking
+28,Male,6,Travelling,5,5,other
+20,Male,10,Reading,6,6,reading
+19,Male,5,Yoga,12,12,meditation_yoga
+18,Male,7,Travelling,5,5,other
+29,Male,8,Walking or Nature Walks,10,10,walking
+22,Female,9,Meditation,11,11,meditation_yoga
+24,Female,3,Social Media Engagement,5,5,social_media
+25,Other,10,Yoga,4,4,meditation_yoga
+20,Other,7,Meditation,6,6,meditation_yoga
+20,Female,7,Spending Time Alone,4,4,other
+26,Male,8,Meditation,5,5,meditation_yoga
+20,Male,6,Yoga,4,4,meditation_yoga
+29,Female,2,Travelling,7,7,other
+26,Male,10,Reading,8,8,reading
+18,Other,1,Travelling,9,9,other
+29,Female,2,Yoga,9,9,meditation_yoga
+25,Female,6,Watching Sports,9,9,exercise
+21,Female,8,Talking to Friends,8,8,talking
+23,Male,3,Walking or Nature Walks,11,11,walking
+22,Male,3,Spending Time Alone,8,8,other
+29,Male,2,Yoga,7,7,meditation_yoga
+19,Male,5,Social Media Engagement,11,11,social_media
+24,Female,4,Travelling,12,12,other
+19,Male,3,Walking or Nature Walks,6,6,walking
+27,Male,4,Watching Sports,11,11,exercise
+23,Male,2,Watching Sports,9,9,exercise
+30,Male,8,Meditation,10,10,meditation_yoga
+25,Male,7,Social Media Engagement,8,8,social_media
+25,Male,8,Talking to Friends,11,11,talking
+25,Other,5,Yoga,4,4,meditation_yoga
+30,Female,3,Social Media Engagement,9,9,social_media
+21,Female,6,Social Media Engagement,5,5,social_media
+27,Female,10,Exercise,6,6,exercise
+25,Other,5,Talking to Friends,12,12,talking
+30,Female,10,Watching Sports,6,6,exercise
+23,Female,4,Walking or Nature Walks,5,5,walking
+30,Male,3,Watching Sports,9,9,exercise
+21,Male,1,Spending Time Alone,7,7,other
+29,Female,3,Travelling,12,12,other
+30,Female,1,Social Media Engagement,4,4,social_media
+22,Female,2,Exercise,12,12,exercise
+21,Female,1,Talking to Friends,12,12,talking
+27,Male,9,Watching Sports,9,9,exercise
+28,Female,2,Watching Sports,12,12,exercise
+28,Female,1,Exercise,12,12,exercise
+22,Female,1,Exercise,11,11,exercise
+26,Female,5,Yoga,5,5,meditation_yoga
+25,Male,1,Watching Sports,8,8,exercise
+22,Male,10,Talking to Friends,8,8,talking
+21,Male,9,Meditation,7,7,meditation_yoga
+18,Male,5,Talking to Friends,11,11,talking
+25,Female,4,Meditation,7,7,meditation_yoga
+18,Female,8,Travelling,10,10,other
+30,Female,7,Travelling,6,6,other
+27,Female,7,Spending Time Alone,7,7,other
+28,Female,6,Social Media Engagement,4,4,social_media
+19,Female,6,Yoga,4,4,meditation_yoga
+22,Other,3,Spending Time Alone,12,12,other
+19,Male,9,Walking or Nature Walks,4,4,walking
+21,Other,3,Watching Sports,5,5,exercise
+26,Male,4,Spending Time Alone,7,7,other
+23,Female,2,Travelling,6,6,other
+23,Female,5,Watching Sports,12,12,exercise
+21,Male,5,Meditation,10,10,meditation_yoga
+28,Female,7,Travelling,4,4,other
+18,Female,10,Walking or Nature Walks,5,5,walking
+22,Female,8,Spending Time Alone,7,7,other
+30,Male,4,Meditation,9,9,meditation_yoga
+20,Female,7,Watching Sports,8,8,exercise
+26,Male,10,Walking or Nature Walks,5,5,walking
+20,Male,10,Watching Sports,12,12,exercise
+26,Male,9,Walking or Nature Walks,11,11,walking
+25,Other,8,Watching Sports,7,7,exercise
+22,Male,3,Social Media Engagement,6,6,social_media
+22,Other,1,Exercise,4,4,exercise
+29,Male,6,Yoga,9,9,meditation_yoga
+27,Female,3,Watching Sports,11,11,exercise
+30,Female,5,Walking or Nature Walks,9,9,walking
+21,Female,2,Watching Sports,5,5,exercise
+25,Male,1,Walking or Nature Walks,7,7,walking
+28,Male,1,Yoga,9,9,meditation_yoga
+19,Male,1,Social Media Engagement,8,8,social_media
+18,Female,5,Spending Time Alone,11,11,other
+18,Male,5,Reading,10,10,reading
+22,Male,5,Watching Sports,4,4,exercise
+18,Female,2,Travelling,5,5,other
+18,Male,7,Reading,6,6,reading
+20,Female,1,Spending Time Alone,9,9,other
+24,Male,6,Reading,4,4,reading
+28,Male,3,Meditation,7,7,meditation_yoga
+29,Other,6,Spending Time Alone,11,11,other
+19,Male,4,Social Media Engagement,4,4,social_media
+19,Male,7,Meditation,9,9,meditation_yoga
+27,Female,2,Walking or Nature Walks,8,8,walking
+19,Male,3,Travelling,9,9,other
+26,Male,9,Meditation,7,7,meditation_yoga
+23,Male,5,Yoga,8,8,meditation_yoga
+26,Other,8,Reading,6,6,reading
+24,Male,1,Travelling,9,9,other
+18,Male,1,Watching Sports,8,8,exercise
+22,Male,9,Spending Time Alone,12,12,other
+19,Male,6,Exercise,7,7,exercise
+30,Female,4,Reading,7,7,reading
+22,Male,2,Spending Time Alone,6,6,other
+30,Female,5,Yoga,11,11,meditation_yoga
+23,Male,3,Travelling,9,9,other
+22,Female,8,Watching Sports,5,5,exercise
+25,Male,1,Travelling,11,11,other
+21,Other,10,Watching Sports,4,4,exercise
+22,Female,10,Yoga,8,8,meditation_yoga
+21,Female,5,Walking or Nature Walks,11,11,walking
+20,Other,9,Exercise,11,11,exercise
+24,Female,9,Walking or Nature Walks,11,11,walking
+26,Male,8,Meditation,10,10,meditation_yoga
+24,Male,6,Spending Time Alone,4,4,other
+18,Male,9,Meditation,4,4,meditation_yoga
+22,Male,1,Talking to Friends,10,10,talking
+26,Female,10,Talking to Friends,6,6,talking
+20,Female,3,Spending Time Alone,11,11,other
+26,Female,7,Yoga,12,12,meditation_yoga
+19,Female,4,Travelling,12,12,other
+30,Male,2,Watching Sports,7,7,exercise
+29,Female,10,Watching Sports,6,6,exercise
+20,Male,6,Walking or Nature Walks,7,7,walking
+19,Male,7,Reading,11,11,reading
+24,Male,10,Social Media Engagement,10,10,social_media
+24,Male,10,Reading,4,4,reading
+19,Male,7,Reading,11,11,reading
+30,Female,4,Walking or Nature Walks,7,7,walking
+27,Female,5,Watching Sports,8,8,exercise
+30,Female,4,Travelling,9,9,other
+30,Male,4,Exercise,6,6,exercise
+27,Female,1,Walking or Nature Walks,7,7,walking
+25,Male,4,Walking or Nature Walks,4,4,walking
+18,Male,1,Travelling,4,4,other
+25,Male,9,Meditation,6,6,meditation_yoga
+30,Male,3,Yoga,10,10,meditation_yoga
+25,Male,8,Yoga,10,10,meditation_yoga
+19,Male,5,Travelling,7,7,other
+24,Other,2,Exercise,11,11,exercise
+23,Female,1,Meditation,12,12,meditation_yoga
+23,Male,9,Social Media Engagement,11,11,social_media
+29,Female,2,Meditation,10,10,meditation_yoga
+21,Female,4,Reading,5,5,reading
